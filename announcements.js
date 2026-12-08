@@ -8,6 +8,36 @@
 
 window.TSA_ANNOUNCEMENTS = [
  {
+  "id": "tag:canvas.instructure.com,2026-12-08:/discussion_topics/discussion_topic_64808",
+  "title": "Update on Available Events",
+  "author": "Ila Lu",
+  "initials": "IL",
+  "published": "2026-12-08T08:33:50-08:00",
+  "posted": "Posted Dec 8, 2026",
+  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/64808",
+  "html": "<p>Due to a high influx of requests for events, our officer team has decided to revise our procedure to maximize the number of students that compete at state. Please see the following changes: </p>\n<ul>\n<li>Please <strong>disregard all emails on your status of getting an event</strong>. We will be redoing events that were unfilled as of intrachapters based on the conditions listed below and in this order of precedence:\n<ul>\n<li>If you did not make state from intrachapters</li>\n<li>What time we received the email - first come, first served (Canvas announcement replies will not be considered) </li>\n<li>If you are in a group event, at least 50% of your team members have to be people who did not make state </li>\n</ul>\n</li>\n</ul>\n<p>We apologize for any confusion and appreciate your patience! We will release an updated spreadsheet with people who received events after we take some time to process and filter through the high volume of emails that we received. </p>"
+ },
+ {
+  "id": "tag:canvas.instructure.com,2026-12-07:/discussion_topics/discussion_topic_64781",
+  "title": "Available Events",
+  "author": "Ila Lu",
+  "initials": "IL",
+  "published": "2026-12-07T18:23:10-08:00",
+  "posted": "Posted Dec 7, 2026",
+  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/64781",
+  "html": "<p>Hi all, here are the events that are not yet filled and <strong>will be filled on a first-come, first-served basis</strong>. To ensure that everyone has a fair chance, we will be limiting it to <strong>one event per person</strong>: </p>\n<p>CAD 2D Architecture – 1 spot </p>\n<p>Structural Design &amp; Engineering – unlimited  </p>\n<p>TO CLARIFY: we are <strong>only accepting event sign-ups for people who email </strong>an officer (preferably <a href=\"mailto:1053868@lwsd.org\" target=\"_blank\" rel=\"noopener noreferrer\">1053868@lwsd.org</a>), as stated in the first announcement that was posted. Sign-ups are currently being updated on the <a href=\"https://lwsd-my.sharepoint.com/:x:/r/personal/1046594_lwsd_org/Documents/TSA%20Officer/TSA%20Officer%2026-27/Intrachapters/26-27%20TSA%20Team%20Assignments.xlsx?d=w24724f4ef8334ca5be0acd5d357b3bda&amp;csf=1&amp;web=1&amp;e=r9ECU8\" target=\"_blank\" rel=\"noopener noreferrer\">26-27 TSA Team Assignments.xlsx</a> spreadsheet.</p>"
+ },
+ {
+  "id": "tag:canvas.instructure.com,2026-12-07:/discussion_topics/discussion_topic_64776",
+  "title": "State Events",
+  "author": "Ila Lu",
+  "initials": "IL",
+  "published": "2026-12-07T16:50:37-08:00",
+  "posted": "Posted Dec 7, 2026",
+  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/64776",
+  "html": "<p>Hi everyone! If you did not make states but would like to enter an event <strong>that is not full</strong>, <strong>please email us to let us know</strong> what event(s) you would like to participate in. The chapter limits can be accessed through the homepage of our Canvas.</p>"
+ },
+ {
   "id": "tag:canvas.instructure.com,2026-12-04:/discussion_topics/discussion_topic_64579",
   "title": "Intrachapter Results",
   "author": "Sayuri Kuruppu",
@@ -126,35 +156,5 @@ window.TSA_ANNOUNCEMENTS = [
   "posted": "Posted Nov 5, 2026",
   "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/62800",
   "html": "<p>Hello everyone,<br>In order to run intrachapters and have the judging be as fair and realistic to states as possible, <strong>we need the help of parent volunteers!</strong> Parent volunteers are what help make intrachapters possible, and any help is greatly appreciated!</p>\n<p><strong>Parent volunteers may partake in two types of judging.</strong> The type of judging for each event is listed in the signup genius.<br>- In-person judging (at the times listed on the signup sheet)<br>- Online judging (these can happen in parents&#x27; own time between the dates 11/20 to 11/30)</p>\n<p>Please ask your parents if there are any specific events that interest them and to see if there are any judging formats/times that work for them. <strong>To sign up, please use this signup genius, and be sure to fill it out by November 11th, at 11:59pm:</strong> <a href=\"https://www.signupgenius.com/go/10C054BAAA72AA3FDC52-65164241-parent\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.signupgenius.com/go/10C054BAAA72AA3FDC52-65164241-parent</a></p>\n<p><strong>As a note, parents should avoid judging for an event that their student is participating in.</strong></p>\n<p>Let us know if you have any questions, and we greatly appreciate your help!</p>"
- },
- {
-  "id": "tag:canvas.instructure.com,2026-11-05:/discussion_topics/discussion_topic_62799",
-  "title": "Intrachapter Event Schedule",
-  "author": "Sayuri Kuruppu",
-  "initials": "SK",
-  "published": "2026-11-05T19:23:17-08:00",
-  "posted": "Posted Nov 5, 2026",
-  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/62799",
-  "html": "<p>Hey everyone,</p>\n<p>Here&#x27;s some info on the event schedules for intrachapters.</p>\n<p><strong>IMPORTANT NOTES:</strong></p>\n<ul>\n<li><strong>If you have 2 in-person events that conflict,</strong> then you should default to <strong>attending your non-testing event</strong>, and also <strong>notify the officers </strong>of your conflict as soon as possible so we can schedule a makeup testing date.</li>\n<li><strong>If you are participating in Extemporaneous Speech or Prepared Presentation</strong>, you must sign up for a time slot using this signup genius: <a href=\"https://www.signupgenius.com/go/10C054BAAA72AA3FDC52-67397497-inperson\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.signupgenius.com/go/10C054BAAA72AA3FDC52-67397497-inperson</a></li>\n<li>For all other in-person events, you are expected to show up for the duration of the listed timing in the schedule below</li>\n<li>Some digital events must be completed in person (and are included in the schedule below). Submissions for these events will be due at the end of the time block of that event.</li>\n<li>All other online events will be due on November 20th, at 11:59pm.</li>\n</ul>\n<p>As always, feel free to email us if you have any questions!</p>\n<strong>Mon, Nov. 16th</strong>\n<strong>Tue, Nov. 17th</strong>\n<strong>Wed, Nov. 18th</strong>\n<strong>Thu, Nov. 19th</strong>\n<strong>Fri, Nov 20th</strong>\n<p><strong>Technology Bowl</strong></p>\n<p>(Testing)</p>\n<p>Time: 3:20 - 4:30pm</p>\n<p>Room: D135</p>\n<p><strong>Artificial Intelligence</strong></p>\n<p>(Testing)</p>\n<p>Time: 3:20 - 4:30pm</p>\n<p>Room: D135</p>\n<p><strong>Forensic Science</strong></p>\n<p>(Testing)</p>\n<p>Time: 1:35 - 2:45pm</p>\n<p>Room: D135</p>\n<p><strong>Extemporaneous Speech</strong></p>\n<p>(sign up for time slot)</p>\n<p>Time: 3:20 - 4:30pm</p>\n<p>Room: D135</p>\n<p><strong>CAD Engineering</strong></p>\n<p>Time: 3:20 - 6:30pm</p>\n<p>Room: D135</p>\n<p><strong>Data Science &amp; Analytics</strong></p>\n<p>Time: 3:20 - 5:30pm</p>\n<p>Room: D130</p>\n<p><strong>Tech Problem Solving</strong></p>\n<p>Time: 3:20 - 4:30pm</p>\n<p>Room: D130</p>\n<p><strong>Prepared Presentation</strong></p>\n<p>(sign up for time slot)</p>\n<p>Time: 1:35 - 2:45pm</p>\n<p>Room: D130</p>\n<p><strong>Prepared Presentation </strong></p>\n<p>(sign up for time slot)</p>\n<p>Time: 3:20 - 4:30pm</p>\n<p>Room: D130</p>\n<p><strong>Prepared Presentation </strong></p>\n<p>(sign up for time slot)</p>\n<p>Time: 3:20 - 4:30pm</p>\n<p>Room: D130</p>"
- },
- {
-  "id": "tag:canvas.instructure.com,2026-11-03:/discussion_topics/discussion_topic_62564",
-  "title": "Event Registration Updates",
-  "author": "Anika Bhadra",
-  "initials": "AB",
-  "published": "2026-11-03T15:37:06-08:00",
-  "posted": "Posted Nov 3, 2026",
-  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/62564",
-  "html": "<p>Hello everyone! If your name is in red on the registration excel OR you want to change partners or drop events, email <a href=\"mailto:1060112@lwsd.org\" target=\"_blank\" rel=\"noopener noreferrer\">1060112@lwsd.org</a>, <a href=\"mailto:1053868@lwsd.org\" target=\"_blank\" rel=\"noopener noreferrer\">1053868@lwsd.org</a>, <a href=\"mailto:1053337@lwsd.org\" target=\"_blank\" rel=\"noopener noreferrer\">1053337@lwsd.org</a>, <a href=\"mailto:1066968@lwsd.org\" target=\"_blank\" rel=\"noopener noreferrer\">1066968@lwsd.org</a>, <a href=\"mailto:1046594@lwsd.org\" target=\"_blank\" rel=\"noopener noreferrer\">1046594@lwsd.org</a>, and 1058748@lwsd.org. The deadline to make these changes is THIS FRIDAY, 11/06. As always, feel free to email one of us if you have any questions. </p>"
- },
- {
-  "id": "tag:canvas.instructure.com,2026-11-02:/discussion_topics/discussion_topic_62467",
-  "title": "Eastlake TSA Intrachapter Info",
-  "author": "Sayuri Kuruppu",
-  "initials": "SK",
-  "published": "2026-11-02T16:25:02-08:00",
-  "posted": "Posted Nov 2, 2026",
-  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/62467",
-  "html": "<p>Hello everyone!<br>Eastlake TSA&#x27;s intrachapter competition is approaching, so here&#x27;s everything you need to know.<br><strong>Intrachapters will be from Nov 16-20</strong> (the week before Thanksgiving break!)</p>\n<p><strong>Team Assignments</strong></p>\n<p>Please review the team assignments and meet with your teams so you can get ready for intrachapters as soon as possible.<br><strong>Some names/teams are in RED TEXT. If this is you, review the note written, resolve the issue, and email us ASAP about the changes you make.</strong><br>If any information seems inaccurate or you have any questions, feel free to reach out to us.</p>\n<p>To see the team assignments, please see <strong>here</strong>: https://lwsd-my.sharepoint.com/:x:/g/personal/1046594_lwsd_org/IQBOT3IkM_ilTL4KzV01ezvaASI_gS0Di7Lej1ycxiaahD4?e=ZwJdrm<br>This link will also be on the TSA Canvas Homepage.</p>\n<p><strong>Events</strong></p>\n<p>The complete <strong>event guidelines</strong> have been published in Canvas under Files (2026-2027 -&gt; Event Guides). Most events will be in the overall 2027-2028 events guide, but Washington-Only events will have their own documents.<br>For intrachapters you will be expected to complete your projects according to our <strong>MODIFIED RUBRICS</strong>, which have essentially shortened down your projects to make them more feasible by the deadline.</p>\n<p>To review the intrachapter event rubrics please see <strong>here</strong>: https://lwsd-my.sharepoint.com/:x:/g/personal/1046594_lwsd_org/IQAl-qUir-4uRrSOorCzrywJARXMLavTAcVYdOpASQ9pxek?e=r4RVS1<br>This link will also be accessible on the TSA Canvas Homepage.</p>\n<p>Note: In the intrachapter rubrics document, some events are listed as On-Demand events, meaning they will be happening during the week of intrachapters itself. You will receive more information on these events closer to the actual competition dates.<strong></strong></p>\n<p><strong>All events must be completed in response to the EVENT THEMES. </strong>To review information on event themes and prompts, please see <strong>here</strong>: https://www.washingtontsa.org/high-school-events</p>\n<p><strong>All online submissions will be due at 11:59 pm on Friday, November 20th</strong>. We will release forms for submissions closer to the competition date.</p>"
  }
 ];
