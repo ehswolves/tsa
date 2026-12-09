@@ -8,6 +8,16 @@
 
 window.TSA_ANNOUNCEMENTS = [
  {
+  "id": "tag:canvas.instructure.com,2026-12-09:/discussion_topics/discussion_topic_64882",
+  "title": "Available Events Deadline",
+  "author": "Anika Bhadra",
+  "initials": "AB",
+  "published": "2026-12-09T08:04:21-08:00",
+  "posted": "Posted Dec 9, 2026",
+  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/64882",
+  "html": "<p>Hi Everyone!</p>\n<p>Just to clarify, the deadline for requesting available events for states is <strong>tonight (December 9th) at 11:59pm</strong>. Everything from the previous message still holds true -- after the deadline, the officer team will assign events based on time of request, with first priority going to people who did not make states (for new individual events) and teams where 50% or more members did not make states (for team events).<br><br>~ The TSA Officer Team</p>"
+ },
+ {
   "id": "tag:canvas.instructure.com,2026-12-08:/discussion_topics/discussion_topic_64808",
   "title": "Update on Available Events",
   "author": "Ila Lu",
@@ -15,7 +25,7 @@ window.TSA_ANNOUNCEMENTS = [
   "published": "2026-12-08T08:33:50-08:00",
   "posted": "Posted Dec 8, 2026",
   "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/64808",
-  "html": "<p>Due to a high influx of requests for events, our officer team has decided to revise our procedure to maximize the number of students that compete at state. Please see the following changes: </p>\n<ul>\n<li>Please <strong>disregard all emails on your status of getting an event</strong>. We will be redoing events that were unfilled as of intrachapters based on the conditions listed below and in this order of precedence:\n<ul>\n<li>If you did not make state from intrachapters</li>\n<li>What time we received the email - first come, first served (Canvas announcement replies will not be considered) </li>\n<li>If you are in a group event, at least 50% of your team members have to be people who did not make state </li>\n</ul>\n</li>\n</ul>\n<p>We apologize for any confusion and appreciate your patience! We will release an updated spreadsheet with people who received events after we take some time to process and filter through the high volume of emails that we received. </p>"
+  "html": "<p>Due to a high influx of requests for events, our officer team has decided to revise our procedure to maximize the number of students that compete at state. Please see the following changes: </p>\n<ul>\n<li>Please <strong>disregard all emails on your status of getting an event</strong>. We will be redoing events that were unfilled as of intrachapters based on the conditions listed below and in this order of precedence:\n<ul>\n<li>If you did not make state from intrachapters</li>\n<li>What time we received the email - first come, first served (Canvas announcement replies will not be considered) </li>\n<li>If you are in a group event, at least 50% of your team members have to be people who did not make state</li>\n<li>We will take requests up until Dec. 9 at 11:59PM </li>\n</ul>\n</li>\n</ul>\n<p>We apologize for any confusion and appreciate your patience! We will release an updated spreadsheet with people who received events after we take some time to process and filter through the high volume of emails that we received. </p>"
  },
  {
   "id": "tag:canvas.instructure.com,2026-12-07:/discussion_topics/discussion_topic_64781",
@@ -146,15 +156,5 @@ window.TSA_ANNOUNCEMENTS = [
   "posted": "Posted Nov 10, 2026",
   "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/63131",
   "html": "<p>Hi everyone! A reminder that we have our intrachapter information meeting <strong>THIS THURSDAY</strong> in the lower commons. This is a full chapter meeting, so it is MANDATORY for everyone. We&#x27;ll also be going over common mistakes and tips for before you submit. If you stay for the whole time, you will get a workshop credit in addition to the meeting credit. </p>\n<p>See you all there!</p>"
- },
- {
-  "id": "tag:canvas.instructure.com,2026-11-05:/discussion_topics/discussion_topic_62800",
-  "title": "Parent Volunteers Needed!!!",
-  "author": "Sayuri Kuruppu",
-  "initials": "SK",
-  "published": "2026-11-05T19:23:36-08:00",
-  "posted": "Posted Nov 5, 2026",
-  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/62800",
-  "html": "<p>Hello everyone,<br>In order to run intrachapters and have the judging be as fair and realistic to states as possible, <strong>we need the help of parent volunteers!</strong> Parent volunteers are what help make intrachapters possible, and any help is greatly appreciated!</p>\n<p><strong>Parent volunteers may partake in two types of judging.</strong> The type of judging for each event is listed in the signup genius.<br>- In-person judging (at the times listed on the signup sheet)<br>- Online judging (these can happen in parents&#x27; own time between the dates 11/20 to 11/30)</p>\n<p>Please ask your parents if there are any specific events that interest them and to see if there are any judging formats/times that work for them. <strong>To sign up, please use this signup genius, and be sure to fill it out by November 11th, at 11:59pm:</strong> <a href=\"https://www.signupgenius.com/go/10C054BAAA72AA3FDC52-65164241-parent\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.signupgenius.com/go/10C054BAAA72AA3FDC52-65164241-parent</a></p>\n<p><strong>As a note, parents should avoid judging for an event that their student is participating in.</strong></p>\n<p>Let us know if you have any questions, and we greatly appreciate your help!</p>"
  }
 ];
