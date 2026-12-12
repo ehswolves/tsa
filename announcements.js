@@ -8,6 +8,16 @@
 
 window.TSA_ANNOUNCEMENTS = [
  {
+  "id": "tag:canvas.instructure.com,2026-12-11:/discussion_topics/discussion_topic_65160",
+  "title": "Event Rubrics",
+  "author": "Sayuri Kuruppu",
+  "initials": "SK",
+  "published": "2026-12-11T18:27:42-08:00",
+  "posted": "Posted Dec 11, 2026",
+  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/65160",
+  "html": "<p>Hello everyone,</p>\n<p>Here are the graded event rubrics - <a href=\"https://lwsd-my.sharepoint.com/:f:/r/personal/1046594_lwsd_org/_layouts/15/onedrive.aspx?id=%2Fpersonal%2F1046594%5Flwsd%5Forg%2FDocuments%2FTSA%20Officer%2FTSA%20Officer%2026%2D27%2FIntrachapters%2FGraded%20Project%20Rubrics&amp;share=cgryFm9p9Sq9S7PbEkHTytFOEgUD6UOoLP8td6RJj9I4I14VuA\" target=\"_blank\" rel=\"noopener noreferrer\">Graded Project Rubrics</a></p>\n<p>As a reminder, <strong>please check the intrachapters results page again</strong> - some events have been updated since they were first posted</p>\n<p>Once again, if you have any questions, feel free to email us</p>"
+ },
+ {
   "id": "tag:canvas.instructure.com,2026-12-09:/discussion_topics/discussion_topic_64882",
   "title": "Available Events Deadline",
   "author": "Anika Bhadra",
@@ -146,15 +156,5 @@ window.TSA_ANNOUNCEMENTS = [
   "posted": "Posted Nov 13, 2026",
   "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/63313",
   "html": "<p>Hey everyone!</p>\n<p>The TSA Dues of $65 are in the LWSD payment portal. These dues are <strong>mandatory </strong>and you will not be able to advance to state if you don&#x27;t pay, even if you qualify. They are due on Friday, November 20th, at 11:59 PM. Let us know if you have any questions or would need a waived fee, due to a financial situation.</p>"
- },
- {
-  "id": "tag:canvas.instructure.com,2026-11-10:/discussion_topics/discussion_topic_63131",
-  "title": "Reminder: Intrachapter Info Meeting on 11/12",
-  "author": "Anika Bhadra",
-  "initials": "AB",
-  "published": "2026-11-10T15:50:03-08:00",
-  "posted": "Posted Nov 10, 2026",
-  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/63131",
-  "html": "<p>Hi everyone! A reminder that we have our intrachapter information meeting <strong>THIS THURSDAY</strong> in the lower commons. This is a full chapter meeting, so it is MANDATORY for everyone. We&#x27;ll also be going over common mistakes and tips for before you submit. If you stay for the whole time, you will get a workshop credit in addition to the meeting credit. </p>\n<p>See you all there!</p>"
  }
 ];
