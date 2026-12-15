@@ -8,6 +8,16 @@
 
 window.TSA_ANNOUNCEMENTS = [
  {
+  "id": "tag:canvas.instructure.com,2026-12-14:/discussion_topics/discussion_topic_65240",
+  "title": "Sweatshirt Sizes",
+  "author": "Ila Lu",
+  "initials": "IL",
+  "published": "2026-12-14T09:14:49-08:00",
+  "posted": "Posted Dec 14, 2026",
+  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/65240",
+  "html": "Hi everyone,\nIf you haven&#x27;t filled out the sweatshirt sizes form, please make sure to do so by Friday through this link: <a href=\"https://forms.cloud.microsoft/r/2TieX18Yt1\" target=\"_blank\" rel=\"noopener noreferrer\">Eastlake TSA Sweatshirt Sizes – Fill out form</a>\nAttached are the responses that we&#x27;ve received so far so please double check before you fill out the form (if needed)!"
+ },
+ {
   "id": "tag:canvas.instructure.com,2026-12-11:/discussion_topics/discussion_topic_65160",
   "title": "Event Rubrics",
   "author": "Sayuri Kuruppu",
@@ -146,15 +156,5 @@ window.TSA_ANNOUNCEMENTS = [
   "posted": "Posted Nov 13, 2026",
   "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/63326",
   "html": "<p>Hi everyone! This year, you will be <strong>receiving a sweatshirt with the club dues</strong>. Please fill out the following Microsoft Forms so that we are able to get the size that you want for your sweatshirt. This is form is <strong>MANDATORY </strong>for all members of TSA. </p>\n<p><a href=\"https://forms.cloud.microsoft/r/2TieX18Yt1\" target=\"_blank\" rel=\"noopener noreferrer\">Eastlake TSA Sweatshirt Sizes – Fill out form</a></p>\n<p>Thank you! </p>"
- },
- {
-  "id": "tag:canvas.instructure.com,2026-11-13:/discussion_topics/discussion_topic_63313",
-  "title": "TSA Dues!",
-  "author": "Shivam Chowdhary",
-  "initials": "SC",
-  "published": "2026-11-13T08:37:05-08:00",
-  "posted": "Posted Nov 13, 2026",
-  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/63313",
-  "html": "<p>Hey everyone!</p>\n<p>The TSA Dues of $65 are in the LWSD payment portal. These dues are <strong>mandatory </strong>and you will not be able to advance to state if you don&#x27;t pay, even if you qualify. They are due on Friday, November 20th, at 11:59 PM. Let us know if you have any questions or would need a waived fee, due to a financial situation.</p>"
  }
 ];
