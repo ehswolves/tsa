@@ -8,6 +8,16 @@
 
 window.TSA_ANNOUNCEMENTS = [
  {
+  "id": "tag:canvas.instructure.com,2026-12-15:/discussion_topics/discussion_topic_65375",
+  "title": "Final State List",
+  "author": "Tanya Acharya",
+  "initials": "TA",
+  "published": "2026-12-15T16:26:08-08:00",
+  "posted": "Posted Dec 15, 2026",
+  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/65375",
+  "html": "<p>Hello Eastlake TSA! Our list for everyone who qualified for states is final! Please access the document below and look at the States tab to see if you qualified. <strong>Even if you have already checked, please double check as some details might have changed.</strong> If you signed up for an open event after intrachapters such as Structural Design, 2D CAD, Robotics, VR, Transportation Modeling, etc, the teams who qualified for those slots is also in this list. Thank you everyone for your patience!</p>\n<p>States List: <a href=\"https://lwsd-my.sharepoint.com/:x:/g/personal/1046594_lwsd_org/IQBOT3IkM_ilTL4KzV01ezvaASI_gS0Di7Lej1ycxiaahD4\" target=\"_blank\" rel=\"noopener noreferrer\">26-27 TSA Team Assignments.xlsx</a></p>"
+ },
+ {
   "id": "tag:canvas.instructure.com,2026-12-14:/discussion_topics/discussion_topic_65240",
   "title": "Sweatshirt Sizes",
   "author": "Ila Lu",
@@ -146,15 +156,5 @@ window.TSA_ANNOUNCEMENTS = [
   "posted": "Posted Nov 13, 2026",
   "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/63416",
   "html": "<p>Hi Eastlake TSA!</p>\n<p>If your team was highlighted in red on the Intrachapters Teams Spreadsheet due to an issue and you did not email us to resolve it, your team has been removed from Intrachapters. Please check the spreadsheet again to make sure all your events are still listed. If you previously contacted us about fixing an issue but your team was still removed, please email all officers so we can get it fixed.</p>\n<p>Thanks!</p>"
- },
- {
-  "id": "tag:canvas.instructure.com,2026-11-13:/discussion_topics/discussion_topic_63326",
-  "title": "Eastlake TSA Sweatshirt Sizes",
-  "author": "Ila Lu",
-  "initials": "IL",
-  "published": "2026-11-13T10:38:10-08:00",
-  "posted": "Posted Nov 13, 2026",
-  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/63326",
-  "html": "<p>Hi everyone! This year, you will be <strong>receiving a sweatshirt with the club dues</strong>. Please fill out the following Microsoft Forms so that we are able to get the size that you want for your sweatshirt. This is form is <strong>MANDATORY </strong>for all members of TSA. </p>\n<p><a href=\"https://forms.cloud.microsoft/r/2TieX18Yt1\" target=\"_blank\" rel=\"noopener noreferrer\">Eastlake TSA Sweatshirt Sizes – Fill out form</a></p>\n<p>Thank you! </p>"
  }
 ];
