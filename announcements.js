@@ -8,6 +8,16 @@
 
 window.TSA_ANNOUNCEMENTS = [
  {
+  "id": "tag:canvas.instructure.com,2026-12-17:/discussion_topics/discussion_topic_65553",
+  "title": "Additional spots at state",
+  "author": "Ila Lu",
+  "initials": "IL",
+  "published": "2026-12-17T16:42:55-08:00",
+  "posted": "Posted Dec 17, 2026",
+  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/65553",
+  "html": "<p>We will have 10 additional spots available at the State Conference for students <strong>who are interested in running for a state officer position or participating in leadership development opportunities.</strong></p>\n<p>Students selected for these spots will be expected to actively participate in and attend the leadership workshops offered throughout the conference.</p>\n<p>If you are interested, <strong>please email both Ms. Pixley and Tanya explaining why you would like to be considered</strong>. Requests will be reviewed <strong>in the order they are received</strong>, taking into consideration your <strong>previous involvement, contributions, and commitment to our TSA chapter</strong>.</p>\n<p>This is a great opportunity to develop your leadership skills, connect with other TSA members across the state, and bring new ideas back to our chapter!</p>"
+ },
+ {
   "id": "tag:canvas.instructure.com,2026-12-15:/discussion_topics/discussion_topic_65375",
   "title": "Final State List",
   "author": "Tanya Acharya",
@@ -146,15 +156,5 @@ window.TSA_ANNOUNCEMENTS = [
   "posted": "Posted Nov 15, 2026",
   "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/63441",
   "html": "<p>Hey everyone,</p>\n<p>With intrachapters this week, make sure you show up on time for your in-person events.</p>\n<p>For all in-person events, you will need to bring <strong>your computers</strong> (this excludes technology problem solving and extemporaneous speech). For prepared presentation, be sure you have your presentations with you on your computer as well. Also, be sure you have any software needed for your events downloaded/accessible on your computers before you come.</p>\n<p>Additionally, during intrachapters you <strong>do not </strong>need to worry about dress codes (although this will not be the case for states).</p>\n<p>As always, if you have any questions feel free to email us!</p>"
- },
- {
-  "id": "tag:canvas.instructure.com,2026-11-13:/discussion_topics/discussion_topic_63416",
-  "title": "URGENT - Intrachapters Team Changes",
-  "author": "Yash Nagarahalli",
-  "initials": "YN",
-  "published": "2026-11-13T20:27:08-08:00",
-  "posted": "Posted Nov 13, 2026",
-  "url": "https://lwsd414.instructure.com/courses/5033/discussion_topics/63416",
-  "html": "<p>Hi Eastlake TSA!</p>\n<p>If your team was highlighted in red on the Intrachapters Teams Spreadsheet due to an issue and you did not email us to resolve it, your team has been removed from Intrachapters. Please check the spreadsheet again to make sure all your events are still listed. If you previously contacted us about fixing an issue but your team was still removed, please email all officers so we can get it fixed.</p>\n<p>Thanks!</p>"
  }
 ];
